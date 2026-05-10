@@ -1,0 +1,884 @@
+{
+  "agency": "Nigeria Emergency Management Agency (NEMA)",
+  "plan_date": "2024-03-15",
+  "district_assignments": {
+    "Lagos": [
+      {
+        "incident_id": "LAG-1001",
+        "type": "oil_spill",
+        "priority": 1,
+        "location": "Victoria Island, Lagos",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 0,
+          "police_units": 2,
+          "hazmat_units": 3
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "LAG-1002",
+        "type": "oil_spill",
+        "priority": 1,
+        "location": "Surulere, Lagos",
+        "shift": "night_22_06",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 0,
+          "police_units": 2,
+          "hazmat_units": 3
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "LAG-1003",
+        "type": "medical_emergency",
+        "priority": 1,
+        "location": "Surulere, Lagos",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 0,
+          "ambulances": 3,
+          "police_units": 0,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "LAG-1000",
+        "type": "road_traffic_accident",
+        "priority": 2,
+        "location": "Victoria Island, Lagos",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "LAG-1006",
+        "type": "flooding",
+        "priority": 2,
+        "location": "Victoria Island, Lagos",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      }
+    ],
+    "Abuja": [
+      {
+        "incident_id": "ABU-1002",
+        "type": "medical_emergency",
+        "priority": 1,
+        "location": "Maitama, Abuja",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 0,
+          "ambulances": 3,
+          "police_units": 0,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "ABU-1005",
+        "type": "building_collapse",
+        "priority": 1,
+        "location": "Maitama, Abuja",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 3,
+          "ambulances": 3,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "ABU-1008",
+        "type": "industrial_accident",
+        "priority": 1,
+        "location": "Wuse, Abuja",
+        "shift": "night_22_06",
+        "resources_assigned": {
+          "fire_units": 2,
+          "ambulances": 2,
+          "police_units": 1,
+          "hazmat_units": 1
+        },
+        "status": "assigned"
+      }
+    ],
+    "Kano": [
+      {
+        "incident_id": "KAN-1001",
+        "type": "flooding",
+        "priority": 1,
+        "location": "Fagge, Kano",
+        "shift": "night_22_06",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "KAN-1002",
+        "type": "fire_outbreak",
+        "priority": 1,
+        "location": "Nassarawa, Kano",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 3,
+          "ambulances": 1,
+          "police_units": 1,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "KAN-1006",
+        "type": "building_collapse",
+        "priority": 2,
+        "location": "Dala, Kano",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 3,
+          "ambulances": 3,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      }
+    ],
+    "Ibadan": [
+      {
+        "incident_id": "IBA-1002",
+        "type": "building_collapse",
+        "priority": 1,
+        "location": "Ibadan North, Ibadan",
+        "shift": "night_22_06",
+        "resources_assigned": {
+          "fire_units": 3,
+          "ambulances": 3,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "IBA-1005",
+        "type": "fire_outbreak",
+        "priority": 1,
+        "location": "Ibadan North, Ibadan",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 3,
+          "ambulances": 1,
+          "police_units": 1,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "IBA-1006",
+        "type": "road_traffic_accident",
+        "priority": 1,
+        "location": "Lagelu, Ibadan",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "IBA-1010",
+        "type": "medical_emergency",
+        "priority": 1,
+        "location": "Ibadan South, Ibadan",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 0,
+          "ambulances": 3,
+          "police_units": 0,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "IBA-1001",
+        "type": "fire_outbreak",
+        "priority": 2,
+        "location": "Oluyole, Ibadan",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 3,
+          "ambulances": 1,
+          "police_units": 1,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      }
+    ],
+    "PortHarcourt": [
+      {
+        "incident_id": "POR-1003",
+        "type": "gas_explosion",
+        "priority": 1,
+        "location": "Eleme, PortHarcourt",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 2,
+          "ambulances": 2,
+          "police_units": 1,
+          "hazmat_units": 2
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "POR-1005",
+        "type": "road_traffic_accident",
+        "priority": 1,
+        "location": "Eleme, PortHarcourt",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "POR-1006",
+        "type": "road_traffic_accident",
+        "priority": 1,
+        "location": "Obio-Akpor, PortHarcourt",
+        "shift": "night_22_06",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "POR-1000",
+        "type": "flooding",
+        "priority": 2,
+        "location": "Eleme, PortHarcourt",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      }
+    ],
+    "Benin": [
+      {
+        "incident_id": "BEN-1001",
+        "type": "road_traffic_accident",
+        "priority": 1,
+        "location": "Ikpoba-Okha, Benin",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "BEN-1003",
+        "type": "flooding",
+        "priority": 1,
+        "location": "Ovia North-East, Benin",
+        "shift": "night_22_06",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "BEN-1006",
+        "type": "fire_outbreak",
+        "priority": 1,
+        "location": "Ovia North-East, Benin",
+        "shift": "night_22_06",
+        "resources_assigned": {
+          "fire_units": 3,
+          "ambulances": 1,
+          "police_units": 1,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "BEN-1010",
+        "type": "gas_explosion",
+        "priority": 1,
+        "location": "Ikpoba-Okha, Benin",
+        "shift": "morning_06_14",
+        "resources_assigned": {
+          "fire_units": 2,
+          "ambulances": 2,
+          "police_units": 1,
+          "hazmat_units": 2
+        },
+        "status": "assigned"
+      }
+    ],
+    "Kaduna": [
+      {
+        "incident_id": "KAD-1009",
+        "type": "oil_spill",
+        "priority": 1,
+        "location": "Igabi, Kaduna",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 0,
+          "police_units": 2,
+          "hazmat_units": 3
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "KAD-1010",
+        "type": "industrial_accident",
+        "priority": 1,
+        "location": "Chikun, Kaduna",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 2,
+          "ambulances": 2,
+          "police_units": 1,
+          "hazmat_units": 1
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "KAD-1011",
+        "type": "industrial_accident",
+        "priority": 1,
+        "location": "Igabi, Kaduna",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 2,
+          "ambulances": 2,
+          "police_units": 1,
+          "hazmat_units": 1
+        },
+        "status": "assigned"
+      }
+    ],
+    "Enugu": [
+      {
+        "incident_id": "ENU-1001",
+        "type": "road_traffic_accident",
+        "priority": 1,
+        "location": "Enugu South, Enugu",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "ENU-1007",
+        "type": "medical_emergency",
+        "priority": 1,
+        "location": "Enugu North, Enugu",
+        "shift": "night_22_06",
+        "resources_assigned": {
+          "fire_units": 0,
+          "ambulances": 3,
+          "police_units": 0,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      },
+      {
+        "incident_id": "ENU-1009",
+        "type": "flooding",
+        "priority": 1,
+        "location": "Nkanu West, Enugu",
+        "shift": "afternoon_14_22",
+        "resources_assigned": {
+          "fire_units": 1,
+          "ambulances": 2,
+          "police_units": 2,
+          "hazmat_units": 0
+        },
+        "status": "assigned"
+      }
+    ]
+  },
+  "unresolved_incidents": [
+    {
+      "incident_id": "ABU-1003",
+      "district": "Abuja",
+      "priority": 1,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "POR-1001",
+      "district": "PortHarcourt",
+      "priority": 1,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "BEN-1004",
+      "district": "Benin",
+      "priority": 1,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "BEN-1009",
+      "district": "Benin",
+      "priority": 1,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAD-1001",
+      "district": "Kaduna",
+      "priority": 1,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "LAG-1004",
+      "district": "Lagos",
+      "priority": 2,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "LAG-1007",
+      "district": "Lagos",
+      "priority": 2,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "LAG-1008",
+      "district": "Lagos",
+      "priority": 2,
+      "type": "flooding",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ABU-1000",
+      "district": "Abuja",
+      "priority": 2,
+      "type": "industrial_accident",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ABU-1004",
+      "district": "Abuja",
+      "priority": 2,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ABU-1006",
+      "district": "Abuja",
+      "priority": 2,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAN-1000",
+      "district": "Kano",
+      "priority": 2,
+      "type": "road_traffic_accident",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAN-1004",
+      "district": "Kano",
+      "priority": 2,
+      "type": "medical_emergency",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAN-1005",
+      "district": "Kano",
+      "priority": 2,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAN-1007",
+      "district": "Kano",
+      "priority": 2,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAN-1009",
+      "district": "Kano",
+      "priority": 2,
+      "type": "medical_emergency",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "IBA-1003",
+      "district": "Ibadan",
+      "priority": 2,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "IBA-1009",
+      "district": "Ibadan",
+      "priority": 2,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "POR-1007",
+      "district": "PortHarcourt",
+      "priority": 2,
+      "type": "fire_outbreak",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "POR-1008",
+      "district": "PortHarcourt",
+      "priority": 2,
+      "type": "flooding",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "BEN-1002",
+      "district": "Benin",
+      "priority": 2,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "BEN-1005",
+      "district": "Benin",
+      "priority": 2,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "BEN-1007",
+      "district": "Benin",
+      "priority": 2,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "BEN-1008",
+      "district": "Benin",
+      "priority": 2,
+      "type": "medical_emergency",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAD-1000",
+      "district": "Kaduna",
+      "priority": 2,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAD-1003",
+      "district": "Kaduna",
+      "priority": 2,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAD-1006",
+      "district": "Kaduna",
+      "priority": 2,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAD-1008",
+      "district": "Kaduna",
+      "priority": 2,
+      "type": "fire_outbreak",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ENU-1002",
+      "district": "Enugu",
+      "priority": 2,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ENU-1006",
+      "district": "Enugu",
+      "priority": 2,
+      "type": "fire_outbreak",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ENU-1010",
+      "district": "Enugu",
+      "priority": 2,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "LAG-1005",
+      "district": "Lagos",
+      "priority": 3,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ABU-1001",
+      "district": "Abuja",
+      "priority": 3,
+      "type": "flooding",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ABU-1007",
+      "district": "Abuja",
+      "priority": 3,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ABU-1009",
+      "district": "Abuja",
+      "priority": 3,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAN-1003",
+      "district": "Kano",
+      "priority": 3,
+      "type": "flooding",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAN-1008",
+      "district": "Kano",
+      "priority": 3,
+      "type": "flooding",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "IBA-1000",
+      "district": "Ibadan",
+      "priority": 3,
+      "type": "medical_emergency",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "IBA-1004",
+      "district": "Ibadan",
+      "priority": 3,
+      "type": "road_traffic_accident",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "IBA-1007",
+      "district": "Ibadan",
+      "priority": 3,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "IBA-1008",
+      "district": "Ibadan",
+      "priority": 3,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "IBA-1011",
+      "district": "Ibadan",
+      "priority": 3,
+      "type": "medical_emergency",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "POR-1002",
+      "district": "PortHarcourt",
+      "priority": 3,
+      "type": "building_collapse",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "POR-1004",
+      "district": "PortHarcourt",
+      "priority": 3,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "POR-1009",
+      "district": "PortHarcourt",
+      "priority": 3,
+      "type": "flooding",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "POR-1010",
+      "district": "PortHarcourt",
+      "priority": 3,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "POR-1011",
+      "district": "PortHarcourt",
+      "priority": 3,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "POR-1012",
+      "district": "PortHarcourt",
+      "priority": 3,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "BEN-1000",
+      "district": "Benin",
+      "priority": 3,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAD-1002",
+      "district": "Kaduna",
+      "priority": 3,
+      "type": "fire_outbreak",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAD-1004",
+      "district": "Kaduna",
+      "priority": 3,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAD-1005",
+      "district": "Kaduna",
+      "priority": 3,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "KAD-1007",
+      "district": "Kaduna",
+      "priority": 3,
+      "type": "medical_emergency",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ENU-1000",
+      "district": "Enugu",
+      "priority": 3,
+      "type": "fire_outbreak",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ENU-1003",
+      "district": "Enugu",
+      "priority": 3,
+      "type": "gas_explosion",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ENU-1004",
+      "district": "Enugu",
+      "priority": 3,
+      "type": "road_traffic_accident",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ENU-1005",
+      "district": "Enugu",
+      "priority": 3,
+      "type": "road_traffic_accident",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ENU-1008",
+      "district": "Enugu",
+      "priority": 3,
+      "type": "road_traffic_accident",
+      "reason": "insufficient_resources_in_shift"
+    },
+    {
+      "incident_id": "ENU-1011",
+      "district": "Enugu",
+      "priority": 3,
+      "type": "oil_spill",
+      "reason": "insufficient_resources_in_shift"
+    }
+  ],
+  "summary": {
+    "total_incidents": 89,
+    "total_assigned": 30,
+    "total_unresolved": 59,
+    "p1_coverage": "25/30",
+    "p2_coverage": "5/31",
+    "shift_utilization": {
+      "morning_06_14": {
+        "ambulances": 22,
+        "fire_units": 18,
+        "police_units": 17,
+        "hazmat_units": 7
+      },
+      "afternoon_14_22": {
+        "ambulances": 20,
+        "fire_units": 15,
+        "police_units": 14,
+        "hazmat_units": 5
+      },
+      "night_22_06": {
+        "ambulances": 15,
+        "fire_units": 12,
+        "police_units": 12,
+        "hazmat_units": 4
+      }
+    }
+  }
+}

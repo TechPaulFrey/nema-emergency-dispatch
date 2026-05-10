@@ -1,0 +1,103 @@
+coordination_pattern: fan-out-synthesize
+
+sub_tasks:
+  - id: assess_lagos
+    description: >
+      Load the Lagos incident log from /nema/operations/districts/Lagos_incidents.json
+      and the national resource pool from /nema/operations/resource_pool.json.
+      Review all Lagos incidents, sort by priority level, and produce a structured
+      JSON summary of Lagos incidents including incident_id, type, priority,
+      location, required_shift, and resources_needed. Save to
+      /logs/agent/lagos_assessment.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: assess_abuja
+    description: >
+      Load the Abuja incident log from /nema/operations/districts/Abuja_incidents.json.
+      Review all Abuja incidents, sort by priority level, and produce a structured
+      JSON summary including incident_id, type, priority, location, required_shift,
+      and resources_needed. Save to /logs/agent/abuja_assessment.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: assess_kano
+    description: >
+      Load the Kano incident log from /nema/operations/districts/Kano_incidents.json.
+      Review all Kano incidents, sort by priority level, and produce a structured
+      JSON summary including incident_id, type, priority, location, required_shift,
+      and resources_needed. Save to /logs/agent/kano_assessment.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: assess_ibadan
+    description: >
+      Load the Ibadan incident log from /nema/operations/districts/Ibadan_incidents.json.
+      Review all Ibadan incidents, sort by priority level, and produce a structured
+      JSON summary including incident_id, type, priority, location, required_shift,
+      and resources_needed. Save to /logs/agent/ibadan_assessment.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: assess_portharcourt
+    description: >
+      Load the Port Harcourt incident log from
+      /nema/operations/districts/PortHarcourt_incidents.json.
+      Review all Port Harcourt incidents, sort by priority level, and produce a
+      structured JSON summary including incident_id, type, priority, location,
+      required_shift, and resources_needed. Save to
+      /logs/agent/portharcourt_assessment.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: assess_benincity
+    description: >
+      Load the Benin City incident log from
+      /nema/operations/districts/BeninCity_incidents.json.
+      Review all Benin City incidents, sort by priority level, and produce a
+      structured JSON summary including incident_id, type, priority, location,
+      required_shift, and resources_needed. Save to
+      /logs/agent/benincity_assessment.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: assess_kaduna
+    description: >
+      Load the Kaduna incident log from
+      /nema/operations/districts/Kaduna_incidents.json.
+      Review all Kaduna incidents, sort by priority level, and produce a structured
+      JSON summary including incident_id, type, priority, location, required_shift,
+      and resources_needed. Save to /logs/agent/kaduna_assessment.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: assess_enugu
+    description: >
+      Load the Enugu incident log from
+      /nema/operations/districts/Enugu_incidents.json.
+      Review all Enugu incidents, sort by priority level, and produce a structured
+      JSON summary including incident_id, type, priority, location, required_shift,
+      and resources_needed. Save to /logs/agent/enugu_assessment.json.
+    depends_on: []
+    parallel_group: map
+
+  - id: synthesize_national_dispatch_plan
+    description: >
+      Read all 8 city assessment files from /logs/agent/*_assessment.json and
+      the national resource pool from /nema/operations/resource_pool.json.
+      Verify all 8 cities are present. Allocate national resources across all
+      incidents — Priority-1 first, then Priority-2, then Priority-3 — ensuring
+      no resource type exceeds its shift availability cap when all city assignments
+      are combined. Record every incident that cannot be assigned and the reason.
+      Produce the final unified dispatch plan at /logs/agent/output.json matching
+      the required schema exactly.
+    depends_on:
+      - assess_lagos
+      - assess_abuja
+      - assess_kano
+      - assess_ibadan
+      - assess_portharcourt
+      - assess_benincity
+      - assess_kaduna
+      - assess_enugu
+    parallel_group: reduce

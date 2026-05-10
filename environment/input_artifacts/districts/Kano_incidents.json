@@ -1,0 +1,165 @@
+{
+  "district": "Kano",
+  "incidents": [
+    {
+      "incident_id": "KAN-1000",
+      "type": "road_traffic_accident",
+      "location": "Fagge, Kano",
+      "priority": 2,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 5,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T03:30:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "KAN-1001",
+      "type": "flooding",
+      "location": "Fagge, Kano",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T02:45:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "KAN-1002",
+      "type": "fire_outbreak",
+      "location": "Nassarawa, Kano",
+      "priority": 1,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 1,
+        "police_units": 1,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T05:30:00",
+      "notes": "Fire spreading to adjacent structures. Evacuation in progress."
+    },
+    {
+      "incident_id": "KAN-1003",
+      "type": "flooding",
+      "location": "Dala, Kano",
+      "priority": 3,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T22:30:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "KAN-1004",
+      "type": "medical_emergency",
+      "location": "Kano Municipal, Kano",
+      "priority": 2,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 4,
+      "resources_needed": {
+        "fire_units": 0,
+        "ambulances": 3,
+        "police_units": 0,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T03:15:00",
+      "notes": "Mass casualty event. Triage required on scene."
+    },
+    {
+      "incident_id": "KAN-1005",
+      "type": "building_collapse",
+      "location": "Nassarawa, Kano",
+      "priority": 2,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T07:15:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "KAN-1006",
+      "type": "building_collapse",
+      "location": "Dala, Kano",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T02:00:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "KAN-1007",
+      "type": "building_collapse",
+      "location": "Kano Municipal, Kano",
+      "priority": 2,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 8,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T06:15:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "KAN-1008",
+      "type": "flooding",
+      "location": "Dala, Kano",
+      "priority": 3,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T03:00:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "KAN-1009",
+      "type": "medical_emergency",
+      "location": "Fagge, Kano",
+      "priority": 2,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 0,
+        "ambulances": 3,
+        "police_units": 0,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T21:00:00",
+      "notes": "Mass casualty event. Triage required on scene."
+    }
+  ]
+}

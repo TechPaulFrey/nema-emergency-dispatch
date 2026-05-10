@@ -1,0 +1,197 @@
+{
+  "district": "Enugu",
+  "incidents": [
+    {
+      "incident_id": "ENU-1000",
+      "type": "fire_outbreak",
+      "location": "Nkanu West, Enugu",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 1,
+        "police_units": 1,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T17:00:00",
+      "notes": "Fire spreading to adjacent structures. Evacuation in progress."
+    },
+    {
+      "incident_id": "ENU-1001",
+      "type": "road_traffic_accident",
+      "location": "Enugu South, Enugu",
+      "priority": 1,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T14:15:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "ENU-1002",
+      "type": "gas_explosion",
+      "location": "Udi, Enugu",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T10:30:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    },
+    {
+      "incident_id": "ENU-1003",
+      "type": "gas_explosion",
+      "location": "Igbo-Eze North, Enugu",
+      "priority": 3,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T02:45:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    },
+    {
+      "incident_id": "ENU-1004",
+      "type": "road_traffic_accident",
+      "location": "Enugu South, Enugu",
+      "priority": 3,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T20:00:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "ENU-1005",
+      "type": "road_traffic_accident",
+      "location": "Enugu North, Enugu",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 4,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T19:15:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "ENU-1006",
+      "type": "fire_outbreak",
+      "location": "Nkanu West, Enugu",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 5,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 1,
+        "police_units": 1,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T06:45:00",
+      "notes": "Fire spreading to adjacent structures. Evacuation in progress."
+    },
+    {
+      "incident_id": "ENU-1007",
+      "type": "medical_emergency",
+      "location": "Enugu North, Enugu",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 0,
+        "ambulances": 3,
+        "police_units": 0,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T05:30:00",
+      "notes": "Mass casualty event. Triage required on scene."
+    },
+    {
+      "incident_id": "ENU-1008",
+      "type": "road_traffic_accident",
+      "location": "Udi, Enugu",
+      "priority": 3,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T12:15:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "ENU-1009",
+      "type": "flooding",
+      "location": "Nkanu West, Enugu",
+      "priority": 1,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T03:00:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "ENU-1010",
+      "type": "oil_spill",
+      "location": "Nkanu West, Enugu",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T20:30:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "ENU-1011",
+      "type": "oil_spill",
+      "location": "Udi, Enugu",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 3,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T11:45:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    }
+  ]
+}

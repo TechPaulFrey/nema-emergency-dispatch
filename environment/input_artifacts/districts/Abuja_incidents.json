@@ -1,0 +1,165 @@
+{
+  "district": "Abuja",
+  "incidents": [
+    {
+      "incident_id": "ABU-1000",
+      "type": "industrial_accident",
+      "location": "Gwarinpa, Abuja",
+      "priority": 2,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 1
+      },
+      "reported_time": "2024-03-15T07:30:00",
+      "notes": "Factory incident. Workers injured. Hazardous materials involved."
+    },
+    {
+      "incident_id": "ABU-1001",
+      "type": "flooding",
+      "location": "Maitama, Abuja",
+      "priority": 3,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 4,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T08:00:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "ABU-1002",
+      "type": "medical_emergency",
+      "location": "Maitama, Abuja",
+      "priority": 1,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 3,
+      "resources_needed": {
+        "fire_units": 0,
+        "ambulances": 3,
+        "police_units": 0,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T20:45:00",
+      "notes": "Mass casualty event. Triage required on scene."
+    },
+    {
+      "incident_id": "ABU-1003",
+      "type": "gas_explosion",
+      "location": "Gwarinpa, Abuja",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T17:30:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    },
+    {
+      "incident_id": "ABU-1004",
+      "type": "oil_spill",
+      "location": "Gwarinpa, Abuja",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T15:00:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "ABU-1005",
+      "type": "building_collapse",
+      "location": "Maitama, Abuja",
+      "priority": 1,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T19:00:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "ABU-1006",
+      "type": "oil_spill",
+      "location": "Gwarinpa, Abuja",
+      "priority": 2,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T08:00:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "ABU-1007",
+      "type": "gas_explosion",
+      "location": "Central Business District, Abuja",
+      "priority": 3,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 3,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T09:45:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    },
+    {
+      "incident_id": "ABU-1008",
+      "type": "industrial_accident",
+      "location": "Wuse, Abuja",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 1
+      },
+      "reported_time": "2024-03-15T16:15:00",
+      "notes": "Factory incident. Workers injured. Hazardous materials involved."
+    },
+    {
+      "incident_id": "ABU-1009",
+      "type": "gas_explosion",
+      "location": "Gwarinpa, Abuja",
+      "priority": 3,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T06:15:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    }
+  ]
+}

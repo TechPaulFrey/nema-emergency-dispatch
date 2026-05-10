@@ -1,0 +1,149 @@
+{
+  "district": "Lagos",
+  "incidents": [
+    {
+      "incident_id": "LAG-1000",
+      "type": "road_traffic_accident",
+      "location": "Victoria Island, Lagos",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T04:00:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "LAG-1001",
+      "type": "oil_spill",
+      "location": "Victoria Island, Lagos",
+      "priority": 1,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 4,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T07:00:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "LAG-1002",
+      "type": "oil_spill",
+      "location": "Surulere, Lagos",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T00:15:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "LAG-1003",
+      "type": "medical_emergency",
+      "location": "Surulere, Lagos",
+      "priority": 1,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 0,
+        "ambulances": 3,
+        "police_units": 0,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T03:00:00",
+      "notes": "Mass casualty event. Triage required on scene."
+    },
+    {
+      "incident_id": "LAG-1004",
+      "type": "building_collapse",
+      "location": "Lekki, Lagos",
+      "priority": 2,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 8,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T08:00:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "LAG-1005",
+      "type": "building_collapse",
+      "location": "Lagos Island, Lagos",
+      "priority": 3,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T17:30:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "LAG-1006",
+      "type": "flooding",
+      "location": "Victoria Island, Lagos",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 4,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T09:00:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "LAG-1007",
+      "type": "building_collapse",
+      "location": "Surulere, Lagos",
+      "priority": 2,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T05:30:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "LAG-1008",
+      "type": "flooding",
+      "location": "Lagos Island, Lagos",
+      "priority": 2,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 4,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T19:15:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    }
+  ]
+}

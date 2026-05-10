@@ -1,0 +1,181 @@
+{
+  "district": "Benin",
+  "incidents": [
+    {
+      "incident_id": "BEN-1000",
+      "type": "gas_explosion",
+      "location": "Egor, Benin",
+      "priority": 3,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T20:45:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    },
+    {
+      "incident_id": "BEN-1001",
+      "type": "road_traffic_accident",
+      "location": "Ikpoba-Okha, Benin",
+      "priority": 1,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T18:30:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "BEN-1002",
+      "type": "building_collapse",
+      "location": "Egor, Benin",
+      "priority": 2,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T13:00:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "BEN-1003",
+      "type": "flooding",
+      "location": "Ovia North-East, Benin",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T00:15:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "BEN-1004",
+      "type": "oil_spill",
+      "location": "Egor, Benin",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T19:30:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "BEN-1005",
+      "type": "gas_explosion",
+      "location": "Ovia North-East, Benin",
+      "priority": 2,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 5,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T10:45:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    },
+    {
+      "incident_id": "BEN-1006",
+      "type": "fire_outbreak",
+      "location": "Ovia North-East, Benin",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 5,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 1,
+        "police_units": 1,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T21:15:00",
+      "notes": "Fire spreading to adjacent structures. Evacuation in progress."
+    },
+    {
+      "incident_id": "BEN-1007",
+      "type": "oil_spill",
+      "location": "Egor, Benin",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T09:15:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "BEN-1008",
+      "type": "medical_emergency",
+      "location": "Ikpoba-Okha, Benin",
+      "priority": 2,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 3,
+      "resources_needed": {
+        "fire_units": 0,
+        "ambulances": 3,
+        "police_units": 0,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T16:45:00",
+      "notes": "Mass casualty event. Triage required on scene."
+    },
+    {
+      "incident_id": "BEN-1009",
+      "type": "building_collapse",
+      "location": "Uhunmwonde, Benin",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 4,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T10:00:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "BEN-1010",
+      "type": "gas_explosion",
+      "location": "Ikpoba-Okha, Benin",
+      "priority": 1,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 4,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T00:00:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    }
+  ]
+}

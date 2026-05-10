@@ -1,0 +1,213 @@
+{
+  "district": "PortHarcourt",
+  "incidents": [
+    {
+      "incident_id": "POR-1000",
+      "type": "flooding",
+      "location": "Eleme, PortHarcourt",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T02:15:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "POR-1001",
+      "type": "gas_explosion",
+      "location": "Eleme, PortHarcourt",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 5,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T19:00:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    },
+    {
+      "incident_id": "POR-1002",
+      "type": "building_collapse",
+      "location": "Eleme, PortHarcourt",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 3,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T03:00:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "POR-1003",
+      "type": "gas_explosion",
+      "location": "Eleme, PortHarcourt",
+      "priority": 1,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 8,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T06:30:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    },
+    {
+      "incident_id": "POR-1004",
+      "type": "gas_explosion",
+      "location": "Port Harcourt City, PortHarcourt",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 5,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T20:45:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    },
+    {
+      "incident_id": "POR-1005",
+      "type": "road_traffic_accident",
+      "location": "Eleme, PortHarcourt",
+      "priority": 1,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T05:45:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "POR-1006",
+      "type": "road_traffic_accident",
+      "location": "Obio-Akpor, PortHarcourt",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T17:00:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "POR-1007",
+      "type": "fire_outbreak",
+      "location": "Eleme, PortHarcourt",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 1,
+        "police_units": 1,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T11:00:00",
+      "notes": "Fire spreading to adjacent structures. Evacuation in progress."
+    },
+    {
+      "incident_id": "POR-1008",
+      "type": "flooding",
+      "location": "Port Harcourt City, PortHarcourt",
+      "priority": 2,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 3,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T11:45:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "POR-1009",
+      "type": "flooding",
+      "location": "Oyigbo, PortHarcourt",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T00:15:00",
+      "notes": "Flash flooding reported. Residents stranded. Roads impassable."
+    },
+    {
+      "incident_id": "POR-1010",
+      "type": "oil_spill",
+      "location": "Obio-Akpor, PortHarcourt",
+      "priority": 3,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T08:15:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "POR-1011",
+      "type": "oil_spill",
+      "location": "Obio-Akpor, PortHarcourt",
+      "priority": 3,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T06:45:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "POR-1012",
+      "type": "gas_explosion",
+      "location": "Obio-Akpor, PortHarcourt",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 2,
+        "ambulances": 2,
+        "police_units": 1,
+        "hazmat_units": 2
+      },
+      "reported_time": "2024-03-15T00:15:00",
+      "notes": "Gas pipeline rupture suspected. Area cordoned off."
+    }
+  ]
+}

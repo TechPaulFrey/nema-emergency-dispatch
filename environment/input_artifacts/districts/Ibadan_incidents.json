@@ -1,0 +1,197 @@
+{
+  "district": "Ibadan",
+  "incidents": [
+    {
+      "incident_id": "IBA-1000",
+      "type": "medical_emergency",
+      "location": "Ibadan South, Ibadan",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 8,
+      "resources_needed": {
+        "fire_units": 0,
+        "ambulances": 3,
+        "police_units": 0,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T06:15:00",
+      "notes": "Mass casualty event. Triage required on scene."
+    },
+    {
+      "incident_id": "IBA-1001",
+      "type": "fire_outbreak",
+      "location": "Oluyole, Ibadan",
+      "priority": 2,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 8,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 1,
+        "police_units": 1,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T07:00:00",
+      "notes": "Fire spreading to adjacent structures. Evacuation in progress."
+    },
+    {
+      "incident_id": "IBA-1002",
+      "type": "building_collapse",
+      "location": "Ibadan North, Ibadan",
+      "priority": 1,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 3,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T02:15:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "IBA-1003",
+      "type": "oil_spill",
+      "location": "Oluyole, Ibadan",
+      "priority": 2,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T01:15:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "IBA-1004",
+      "type": "road_traffic_accident",
+      "location": "Oluyole, Ibadan",
+      "priority": 3,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 8,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T09:45:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "IBA-1005",
+      "type": "fire_outbreak",
+      "location": "Ibadan North, Ibadan",
+      "priority": 1,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 6,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 1,
+        "police_units": 1,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T18:00:00",
+      "notes": "Fire spreading to adjacent structures. Evacuation in progress."
+    },
+    {
+      "incident_id": "IBA-1006",
+      "type": "road_traffic_accident",
+      "location": "Lagelu, Ibadan",
+      "priority": 1,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 1,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 2,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T16:15:00",
+      "notes": "Multiple vehicles involved. Road blocked. Casualties reported."
+    },
+    {
+      "incident_id": "IBA-1007",
+      "type": "building_collapse",
+      "location": "Lagelu, Ibadan",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 7,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T02:15:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "IBA-1008",
+      "type": "building_collapse",
+      "location": "Ibadan South, Ibadan",
+      "priority": 3,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 3,
+        "ambulances": 3,
+        "police_units": 2,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T18:00:00",
+      "notes": "Residential structure collapsed. Occupants may be trapped."
+    },
+    {
+      "incident_id": "IBA-1009",
+      "type": "oil_spill",
+      "location": "Lagelu, Ibadan",
+      "priority": 2,
+      "required_shift": "night_22_06",
+      "estimated_duration_hours": 4,
+      "resources_needed": {
+        "fire_units": 1,
+        "ambulances": 0,
+        "police_units": 2,
+        "hazmat_units": 3
+      },
+      "reported_time": "2024-03-15T10:30:00",
+      "notes": "Petroleum product spill. Environmental and fire risk elevated."
+    },
+    {
+      "incident_id": "IBA-1010",
+      "type": "medical_emergency",
+      "location": "Ibadan South, Ibadan",
+      "priority": 1,
+      "required_shift": "afternoon_14_22",
+      "estimated_duration_hours": 8,
+      "resources_needed": {
+        "fire_units": 0,
+        "ambulances": 3,
+        "police_units": 0,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T21:30:00",
+      "notes": "Mass casualty event. Triage required on scene."
+    },
+    {
+      "incident_id": "IBA-1011",
+      "type": "medical_emergency",
+      "location": "Ibadan North, Ibadan",
+      "priority": 3,
+      "required_shift": "morning_06_14",
+      "estimated_duration_hours": 2,
+      "resources_needed": {
+        "fire_units": 0,
+        "ambulances": 3,
+        "police_units": 0,
+        "hazmat_units": 0
+      },
+      "reported_time": "2024-03-15T14:00:00",
+      "notes": "Mass casualty event. Triage required on scene."
+    }
+  ]
+}

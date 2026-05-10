@@ -1,0 +1,25 @@
+[task]
+name = "swarmbench/emergency-dispatch-planning-8district-fanout"
+description = "Produce a unified national emergency dispatch plan for the Nigeria Emergency Management Agency across 8 major cities. Each city has active incidents with priority levels and resource requirements. Shared national resources have shift-based availability caps. The plan must cover all Priority-1 incidents, maximise Priority-2 coverage, avoid cross-city resource double-booking, and produce a validated JSON dispatch plan."
+
+[metadata]
+verifier_type = "executable"
+domain = "planning-operations"
+coordination_pattern = "fan-out-synthesize"
+human_solving_hours_estimate = 8.0
+human_solving_hours_justification = "A human NEMA operations planner would spend approximately 45 minutes per city reviewing incident logs and computing resource demands (6 hours total across 8 cities), plus 2 hours reconciling cross-city resource conflicts against shift caps and producing the final validated dispatch plan JSON. Total approximately 8 hours for a senior operations planner familiar with NEMA protocols."
+estimated_sub_agents = 9
+input_token_estimate = 120000
+reference_link = "https://www.nema.gov.ng/"
+why_multi_agent = "A single agent must load all 8 city incident files simultaneously, track resource consumption across all shifts globally, and avoid double-booking while processing 89 incidents across 8 cities. Context overload causes the agent to miss Priority-1 incidents, miscount shift utilisation, or drop cities from the final plan. Eight parallel map-agents each own one city and produce clean per-city incident summaries. The synthesizer agent then performs a single global allocation pass with complete structured input from all cities, eliminating cross-city conflicts."
+
+[agent]
+timeout_sec = 600
+
+[verifier]
+timeout_sec = 300
+
+[environment]
+cpus = 2
+memory_mb = 4096
+build_timeout_sec = 600
